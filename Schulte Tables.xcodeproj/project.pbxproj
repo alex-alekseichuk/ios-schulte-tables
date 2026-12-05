@@ -1,0 +1,451 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FAFE81BC1A4C46180079E0B2 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = FAFE81BB1A4C46180079E0B2 /* main.m */; };
+		FAFE81BF1A4C46180079E0B2 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = FAFE81BE1A4C46180079E0B2 /* AppDelegate.m */; };
+		FAFE81C21A4C46180079E0B2 /* TableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = FAFE81C11A4C46180079E0B2 /* TableViewController.m */; };
+		FAFE81C51A4C46180079E0B2 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FAFE81C31A4C46180079E0B2 /* Main.storyboard */; };
+		FAFE81C71A4C46180079E0B2 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FAFE81C61A4C46180079E0B2 /* Images.xcassets */; };
+		FAFE81CA1A4C46180079E0B2 /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = FAFE81C81A4C46180079E0B2 /* LaunchScreen.xib */; };
+		FAFE81D61A4C46180079E0B2 /* Schulte_TablesTests.m in Sources */ = {isa = PBXBuildFile; fileRef = FAFE81D51A4C46180079E0B2 /* Schulte_TablesTests.m */; };
+		FAFE81E21A4C484F0079E0B2 /* TableView.m in Sources */ = {isa = PBXBuildFile; fileRef = FAFE81E11A4C484F0079E0B2 /* TableView.m */; };
+		FAFE81E51A4C48D80079E0B2 /* Table.m in Sources */ = {isa = PBXBuildFile; fileRef = FAFE81E41A4C48D80079E0B2 /* Table.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FAFE81D01A4C46180079E0B2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FAFE81AE1A4C46180079E0B2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAFE81B51A4C46180079E0B2;
+			remoteInfo = "Schulte Tables";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		FAFE81B61A4C46180079E0B2 /* Schulte Tables.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Schulte Tables.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAFE81BA1A4C46180079E0B2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FAFE81BB1A4C46180079E0B2 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		FAFE81BD1A4C46180079E0B2 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		FAFE81BE1A4C46180079E0B2 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		FAFE81C01A4C46180079E0B2 /* TableViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TableViewController.h; sourceTree = "<group>"; };
+		FAFE81C11A4C46180079E0B2 /* TableViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TableViewController.m; sourceTree = "<group>"; };
+		FAFE81C41A4C46180079E0B2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		FAFE81C61A4C46180079E0B2 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		FAFE81C91A4C46180079E0B2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LaunchScreen.xib; sourceTree = "<group>"; };
+		FAFE81CF1A4C46180079E0B2 /* Schulte TablesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Schulte TablesTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAFE81D41A4C46180079E0B2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FAFE81D51A4C46180079E0B2 /* Schulte_TablesTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Schulte_TablesTests.m; sourceTree = "<group>"; };
+		FAFE81E01A4C484F0079E0B2 /* TableView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TableView.h; sourceTree = "<group>"; };
+		FAFE81E11A4C484F0079E0B2 /* TableView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TableView.m; sourceTree = "<group>"; };
+		FAFE81E31A4C48990079E0B2 /* Table.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Table.h; sourceTree = "<group>"; };
+		FAFE81E41A4C48D80079E0B2 /* Table.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = Table.m; path = Model/Table.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FAFE81B31A4C46180079E0B2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAFE81CC1A4C46180079E0B2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FAFE81AD1A4C46180079E0B2 = {
+			isa = PBXGroup;
+			children = (
+				FAFE81B81A4C46180079E0B2 /* Schulte Tables */,
+				FAFE81D21A4C46180079E0B2 /* Schulte TablesTests */,
+				FAFE81B71A4C46180079E0B2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FAFE81B71A4C46180079E0B2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FAFE81B61A4C46180079E0B2 /* Schulte Tables.app */,
+				FAFE81CF1A4C46180079E0B2 /* Schulte TablesTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FAFE81B81A4C46180079E0B2 /* Schulte Tables */ = {
+			isa = PBXGroup;
+			children = (
+				FAFE81E01A4C484F0079E0B2 /* TableView.h */,
+				FAFE81E11A4C484F0079E0B2 /* TableView.m */,
+				FAFE81DF1A4C48010079E0B2 /* Model */,
+				FAFE81BD1A4C46180079E0B2 /* AppDelegate.h */,
+				FAFE81BE1A4C46180079E0B2 /* AppDelegate.m */,
+				FAFE81C01A4C46180079E0B2 /* TableViewController.h */,
+				FAFE81C11A4C46180079E0B2 /* TableViewController.m */,
+				FAFE81C31A4C46180079E0B2 /* Main.storyboard */,
+				FAFE81C61A4C46180079E0B2 /* Images.xcassets */,
+				FAFE81C81A4C46180079E0B2 /* LaunchScreen.xib */,
+				FAFE81B91A4C46180079E0B2 /* Supporting Files */,
+			);
+			path = "Schulte Tables";
+			sourceTree = "<group>";
+		};
+		FAFE81B91A4C46180079E0B2 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				FAFE81BA1A4C46180079E0B2 /* Info.plist */,
+				FAFE81BB1A4C46180079E0B2 /* main.m */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		FAFE81D21A4C46180079E0B2 /* Schulte TablesTests */ = {
+			isa = PBXGroup;
+			children = (
+				FAFE81D51A4C46180079E0B2 /* Schulte_TablesTests.m */,
+				FAFE81D31A4C46180079E0B2 /* Supporting Files */,
+			);
+			path = "Schulte TablesTests";
+			sourceTree = "<group>";
+		};
+		FAFE81D31A4C46180079E0B2 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				FAFE81D41A4C46180079E0B2 /* Info.plist */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		FAFE81DF1A4C48010079E0B2 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				FAFE81E31A4C48990079E0B2 /* Table.h */,
+				FAFE81E41A4C48D80079E0B2 /* Table.m */,
+			);
+			name = Model;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FAFE81B51A4C46180079E0B2 /* Schulte Tables */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAFE81D91A4C46180079E0B2 /* Build configuration list for PBXNativeTarget "Schulte Tables" */;
+			buildPhases = (
+				FAFE81B21A4C46180079E0B2 /* Sources */,
+				FAFE81B31A4C46180079E0B2 /* Frameworks */,
+				FAFE81B41A4C46180079E0B2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Schulte Tables";
+			productName = "Schulte Tables";
+			productReference = FAFE81B61A4C46180079E0B2 /* Schulte Tables.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FAFE81CE1A4C46180079E0B2 /* Schulte TablesTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAFE81DC1A4C46180079E0B2 /* Build configuration list for PBXNativeTarget "Schulte TablesTests" */;
+			buildPhases = (
+				FAFE81CB1A4C46180079E0B2 /* Sources */,
+				FAFE81CC1A4C46180079E0B2 /* Frameworks */,
+				FAFE81CD1A4C46180079E0B2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAFE81D11A4C46180079E0B2 /* PBXTargetDependency */,
+			);
+			name = "Schulte TablesTests";
+			productName = "Schulte TablesTests";
+			productReference = FAFE81CF1A4C46180079E0B2 /* Schulte TablesTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FAFE81AE1A4C46180079E0B2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0610;
+				ORGANIZATIONNAME = "Dr. Watson's Lab.";
+				TargetAttributes = {
+					FAFE81B51A4C46180079E0B2 = {
+						CreatedOnToolsVersion = 6.1.1;
+					};
+					FAFE81CE1A4C46180079E0B2 = {
+						CreatedOnToolsVersion = 6.1.1;
+						TestTargetID = FAFE81B51A4C46180079E0B2;
+					};
+				};
+			};
+			buildConfigurationList = FAFE81B11A4C46180079E0B2 /* Build configuration list for PBXProject "Schulte Tables" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FAFE81AD1A4C46180079E0B2;
+			productRefGroup = FAFE81B71A4C46180079E0B2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FAFE81B51A4C46180079E0B2 /* Schulte Tables */,
+				FAFE81CE1A4C46180079E0B2 /* Schulte TablesTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FAFE81B41A4C46180079E0B2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAFE81C51A4C46180079E0B2 /* Main.storyboard in Resources */,
+				FAFE81CA1A4C46180079E0B2 /* LaunchScreen.xib in Resources */,
+				FAFE81C71A4C46180079E0B2 /* Images.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAFE81CD1A4C46180079E0B2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FAFE81B21A4C46180079E0B2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAFE81C21A4C46180079E0B2 /* TableViewController.m in Sources */,
+				FAFE81E21A4C484F0079E0B2 /* TableView.m in Sources */,
+				FAFE81BF1A4C46180079E0B2 /* AppDelegate.m in Sources */,
+				FAFE81E51A4C48D80079E0B2 /* Table.m in Sources */,
+				FAFE81BC1A4C46180079E0B2 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAFE81CB1A4C46180079E0B2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAFE81D61A4C46180079E0B2 /* Schulte_TablesTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FAFE81D11A4C46180079E0B2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAFE81B51A4C46180079E0B2 /* Schulte Tables */;
+			targetProxy = FAFE81D01A4C46180079E0B2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		FAFE81C31A4C46180079E0B2 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FAFE81C41A4C46180079E0B2 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		FAFE81C81A4C46180079E0B2 /* LaunchScreen.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FAFE81C91A4C46180079E0B2 /* Base */,
+			);
+			name = LaunchScreen.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		FAFE81D71A4C46180079E0B2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 8.1;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FAFE81D81A4C46180079E0B2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 8.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FAFE81DA1A4C46180079E0B2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = "Schulte Tables/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		FAFE81DB1A4C46180079E0B2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = "Schulte Tables/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		FAFE81DD1A4C46180079E0B2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(SDKROOT)/Developer/Library/Frameworks",
+					"$(inherited)",
+				);
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = "Schulte TablesTests/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Schulte Tables.app/Schulte Tables";
+			};
+			name = Debug;
+		};
+		FAFE81DE1A4C46180079E0B2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(SDKROOT)/Developer/Library/Frameworks",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = "Schulte TablesTests/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Schulte Tables.app/Schulte Tables";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FAFE81B11A4C46180079E0B2 /* Build configuration list for PBXProject "Schulte Tables" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAFE81D71A4C46180079E0B2 /* Debug */,
+				FAFE81D81A4C46180079E0B2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FAFE81D91A4C46180079E0B2 /* Build configuration list for PBXNativeTarget "Schulte Tables" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAFE81DA1A4C46180079E0B2 /* Debug */,
+				FAFE81DB1A4C46180079E0B2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FAFE81DC1A4C46180079E0B2 /* Build configuration list for PBXNativeTarget "Schulte TablesTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAFE81DD1A4C46180079E0B2 /* Debug */,
+				FAFE81DE1A4C46180079E0B2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FAFE81AE1A4C46180079E0B2 /* Project object */;
+}

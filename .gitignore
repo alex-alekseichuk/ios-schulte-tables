@@ -1,0 +1,61 @@
+# Xcode
+#
+# gitignore template for Xcode 8+
+# https://github.com/github/gitignore/blob/main/Xcode.gitignore
+
+# Xcode user-specific files
+xcuserdata/
+xcshareddata/
+
+# Xcode sensitive
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Build artifacts
+build/
+Build/
+Dist/
+*.Mode
+*.Mode1
+*.Mode2
+*.mode1
+*.mode2
+*.snippets
+~/*
+
+# Compilation
+*.o
+*.d
+*.gch
+*.gch.*
+*.pch
+*.a
+*.so
+*.dylib
+*.exe
+*.bin
+
+# Archives
+*.zip
+*.gz
+*.bz2
+*.bz
+*.7z
+*.tar
+*.tbz
+*.tbz2
+*.rar
+
+# Other
+.DS_Store
+.hg
+.hgignore
+.hgsigs
+.hgin
+.hg_archival
+.hg_settagger
+.svn
+*.swp
